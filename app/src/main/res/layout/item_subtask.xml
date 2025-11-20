@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="6dp"
+    android:minHeight="44dp">
+
+    <CheckBox
+        android:id="@+id/cbSubtaskCompleted"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:button="@drawable/cb_combie"
+        style="@style/Widget.App.CheckBox.Custom"
+        android:focusable="false"
+        android:focusableInTouchMode="false" />
+
+
+    <TextView
+        android:id="@+id/tvSubtaskTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="8dp"
+        android:textSize="15sp"
+        android:textColor="@color/den_dam"
+        android:background="@android:color/transparent"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:text="Tên nhiệm vụ phụ" />
+
+
+    <ImageView
+        android:id="@+id/ivSubtaskImportant"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginEnd="4dp"
+        android:padding="4dp"
+        android:src="@drawable/ic_star"
+        android:contentDescription="@string/important_subtask"
+        android:visibility="visible" />
+
+
+    <ImageButton
+        android:id="@+id/btnDeleteSubtask"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:padding="6dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_delete"
+        android:contentDescription="@string/delete_subtask"
+        android:visibility="gone"
+        app:tint="@color/den_dam" />
+
+</LinearLayout>

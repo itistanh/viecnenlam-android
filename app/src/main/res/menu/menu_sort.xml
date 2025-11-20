@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/sort_due_date" android:title="Sắp xếp theo thời gian" />
+    <item android:id="@+id/sort_priority" android:title="Sắp xếp theo độ ưu tiên" />
+    <item android:id="@+id/sort_completed" android:title="Sắp xếp theo trình tự của tôi" />
+    <item android:id="@+id/sort_title" android:title="Sắp xếp theo tên" />
+</menu>

@@ -1,0 +1,70 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_marginBottom="5dp"
+    android:layout_marginLeft="10dp"
+    android:layout_marginRight="10dp"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/cbCompleted"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:button="@drawable/cb_combie"
+            style="@style/Widget.App.CheckBox.Custom"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvTaskTitle"
+            app:layout_constraintBottom_toBottomOf="@+id/tvTaskTitle" />
+
+        <TextView
+            android:id="@+id/tvTaskTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Tên công việc"
+            android:textColor="@color/den_dam"
+            android:textSize="15sp"
+            app:layout_constraintEnd_toStartOf="@+id/ivImportant"
+            app:layout_constraintStart_toEndOf="@+id/cbCompleted"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvTaskDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Mô tả"
+            android:textColor="@color/xam_dam"
+            android:textSize="10sp"
+            app:layout_constraintEnd_toEndOf="@+id/tvTaskTitle"
+            app:layout_constraintStart_toStartOf="@+id/tvTaskTitle"
+            app:layout_constraintTop_toBottomOf="@+id/tvTaskTitle" />
+
+        <ImageView
+            android:id="@+id/ivImportant"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:padding="4dp"
+            android:src="@drawable/ic_star"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvTaskTitle"
+            app:layout_constraintBottom_toBottomOf="@+id/tvTaskTitle" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewSubtasks"
+        android:textColor="@color/den_dam"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:nestedScrollingEnabled="false"
+        android:paddingLeft="25dp"
+        android:layout_marginTop="4dp"/>
+</LinearLayout>

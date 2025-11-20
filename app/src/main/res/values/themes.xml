@@ -1,0 +1,15 @@
+<resources>
+
+    <style name="Theme.TodoList" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/trang_nga</item>
+        <item name="android:colorBackground">@color/trang_nga</item>
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+    </style>
+
+    <style name="Widget.App.CheckBox.Custom" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="buttonTint">@null</item>
+    </style>
+
+</resources>

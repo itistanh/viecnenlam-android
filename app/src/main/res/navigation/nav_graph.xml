@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/taskListFragment">
+
+
+    <fragment
+        android:id="@+id/taskListFragment"
+        android:name="com.example.todolist.presentation.ui.screens.TaskListFragment"
+        android:label="Danh sách công việc"
+        tools:layout="@layout/fragment_task_list">
+        <action
+            android:id="@+id/action_taskListFragment_to_taskDetailFragment"
+            app:destination="@id/taskDetailFragment" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/taskDetailFragment"
+        android:name="com.example.todolist.presentation.ui.screens.TaskDetailFragment"
+        android:label="Chi tiết công việc"
+        tools:layout="@layout/fragment_task_detail">
+
+        <argument
+            android:name="taskId"
+            app:argType="long" />
+    </fragment>
+<!--    <fragment-->
+<!--        android:id="@+id/subtaskDetailFragment"-->
+<!--        android:name="com.example.todolist.presentation.ui.screens.SubtaskDetailFragment"-->
+<!--        android:label="Chi tiết Subtask">-->
+<!--        <argument-->
+<!--            android:name="subtaskId"-->
+<!--            app:argType="long" />-->
+<!--    </fragment>-->
+
+</navigation>
